@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TFSMS1", "TFSMS1\TFSMS1.csproj", "{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D9AA1577-2B73-4FE3-9F98-4891E60115D0}
+	EndGlobalSection
+EndGlobal

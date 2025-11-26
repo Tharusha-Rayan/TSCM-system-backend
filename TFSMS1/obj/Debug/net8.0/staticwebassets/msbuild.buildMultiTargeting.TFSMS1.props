@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\TFSMS1.props" />
+</Project>

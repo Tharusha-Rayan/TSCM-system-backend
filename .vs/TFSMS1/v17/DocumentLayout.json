@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\T factory management System full 2\\Backend md\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\models\\collector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\models\\collector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\iemailservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\iemailservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\yeildservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\yeildservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\triprecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\triprecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\routeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\routeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\growerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\growerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\services\\collectorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\services\\collectorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\dtos\\advancecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\dtos\\advancecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|d:\\projects\\t factory management system full 2\\backend md\\tfsms1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1E505FB7-9879-4AA3-ACF1-A6CD5A0962CE}|TFSMS1\\TFSMS1.csproj|solutionrelative:tfsms1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Collector.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Models\\Collector.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Models\\Collector.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Models\\Collector.cs",
+              "RelativeToolTip": "TFSMS1\\Models\\Collector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T15:46:11.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:467216486:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\appsettings.json",
+              "RelativeDocumentMoniker": "TFSMS1\\appsettings.json",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\appsettings.json",
+              "RelativeToolTip": "TFSMS1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T23:16:33.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\IEmailService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\IEmailService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\IEmailService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:07:45.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GrowerService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\GrowerService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\GrowerService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\GrowerService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\GrowerService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:58:41.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "TFSMS1\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:56:54.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TFSMS1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:20:10.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\ReportService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\ReportService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:00:17.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmailService1.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\IEmailService1.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\IEmailService1.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\IEmailService1.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\IEmailService1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:07:51.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RouteService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\RouteService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\RouteService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\RouteService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\RouteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:00:46.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "YeildService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\YeildService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\YeildService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\YeildService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\YeildService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:02:15.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TripRecordService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\TripRecordService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\TripRecordService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\TripRecordService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\TripRecordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:01:16.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VehicleService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\VehicleService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\VehicleService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\VehicleService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\VehicleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:01:52.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CollectorService.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\CollectorService.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Services\\CollectorService.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Services\\CollectorService.cs",
+              "RelativeToolTip": "TFSMS1\\Services\\CollectorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:55:49.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Program.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\Program.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Program.cs",
+              "RelativeToolTip": "TFSMS1\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAFYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:53:10.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdvanceCreateDTO.cs",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\DTOs\\AdvanceCreateDTO.cs",
+              "RelativeDocumentMoniker": "TFSMS1\\DTOs\\AdvanceCreateDTO.cs",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\DTOs\\AdvanceCreateDTO.cs",
+              "RelativeToolTip": "TFSMS1\\DTOs\\AdvanceCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:48:04.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TFSMS1\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\projects\\T factory management System full 2\\Backend md\\TFSMS1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TFSMS1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T04:50:10.139Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 183,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
